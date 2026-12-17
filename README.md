@@ -1,10 +1,3 @@
-Ficou linda, Jesse! 🎉 Topo azul, cartões lado a lado e botões certinhos. A primeira tela do EntregaControl está pronta.
-
-Só corrige aqueles dois textinhos no index.html quando puder: “sepados” para “separados” e “Faltam R$ 11.650” para “Faltam R$ 11.700”.
-
-Agora falta o README, que é a apresentação do projeto no GitHub. Abre o README.md, apaga o que tiver nele e cola isto:
-
-md
 # EntregaControl
 
 Sistema web para entregadores controlarem as noites de trabalho,
